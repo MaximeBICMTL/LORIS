@@ -50,7 +50,6 @@ export default function DownloadPanel({
 
   return (
     <Panel
-      collapsing={false}
       id={id}
       title={t('Downloads', ns)}
     >
@@ -137,9 +136,10 @@ export default function DownloadPanel({
           if (downloads.length > 1) {
             return (
               <Panel
-                collapsing={false}
                 id={id + '-' + i}
                 title={panelName}
+                collapsible={true}
+                defaultCollapsed={i !== 0}
                 key={i}
               >
                 {links}

@@ -221,7 +221,6 @@ function RecordingSection({
               t={t}
             >
               <Panel
-                collapsing={false}
                 id={`signal-viewer-${fileIndex}`}
                 title={
                   t('Signal Viewer', {ns: 'electrophysiology_browser'}) + (

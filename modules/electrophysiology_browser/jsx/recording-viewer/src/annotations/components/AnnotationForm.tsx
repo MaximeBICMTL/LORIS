@@ -1224,9 +1224,8 @@ function AnnotationForm({
               .length > 0 && (
               <>
                 <Panel
-                  collapsing={false}
                   id={`additional-columns-panel`}
-                  class={'panel-primary additional-columns-panel'}
+                  className={'panel-primary additional-columns-panel'}
                   title={
                     <span style={{fontWeight: 'bold'}}>
                       {t('Additional Columns', {

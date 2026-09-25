@@ -1531,10 +1531,11 @@ function HEDEndorsement({
                       </button>
                     </div>
                     <Panel
-                      initCollapsed={true}
+                      collapsible={true}
+                      defaultCollapsed={true}
                       id={`tagged-by-panel-${eventEntry.tagGroup[0].ID}`}
                       key={eventEntry.tagGroup[0].ID}
-                      class={'panel-primary tagged-by-panel' + (
+                      className={'panel-primary tagged-by-panel' + (
                         eventEntry.eventIndex === activeEvent
                           ? ' tagged-by-active'
                           : ''

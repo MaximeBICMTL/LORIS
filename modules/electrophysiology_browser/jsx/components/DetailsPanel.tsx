@@ -31,7 +31,7 @@ export default function DetailsPanel({
   ];
 
   return (
-    <Panel collapsing={false} id={id} title={getPanelTitle(title, t)}>
+    <Panel id={id} title={getPanelTitle(title, t)}>
       <div className="acquisition-details-columns">
         {columns.map((column, i) => (
           <div key={i} className="table-responsive">

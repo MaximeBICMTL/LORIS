@@ -19,7 +19,7 @@ type SummaryPanelProps = {
  */
 export default function SummaryPanel({data = [], id, t}: SummaryPanelProps) {
   return (
-    <Panel collapsing={false} id={id} title={t('Summary', ns)}>
+    <Panel id={id} title={t('Summary', ns)}>
       <div style={panelBodyStyle}>
         <table style={tableStyle} className="table-bordered">
           <tbody>

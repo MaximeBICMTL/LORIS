@@ -1883,10 +1883,9 @@ function DatasetTagger({
                     {
                       datasetTags[activeColumnName][activeFieldValue].length > 0 && (
                         <Panel
-                          collapsing={false}
                           id={`tagged-by-panel-${activeColumnName}-${activeFieldValue}`}
                           key={`tagged-by-panel-${activeColumnName}-${activeFieldValue}`}
-                          class={'panel-primary dataset-tagged-by-panel'}
+                          className={'panel-primary dataset-tagged-by-panel'}
                           title={
                             <>
                               {t(

@@ -13,7 +13,6 @@ function MontagePanel({id}: {id: string}) {
 
   return (
     <Panel
-      collapsing={false}
       id={id}
       title={
         <>
